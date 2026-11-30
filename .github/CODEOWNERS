@@ -1,0 +1,4 @@
+# Replace these example teams with your Trust and platform owners.
+/trust/approvals.yml @mrphilbrown
+/.github/workflows/ai-trustbom.yml @mrphilbrown
+/.github/actions/trustbom/ @mrphilbrown
