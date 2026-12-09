@@ -32,10 +32,8 @@ The tutorial provides all of the steps to get started, but here is a quick summa
    ```
 
 The `workshop/` files are not in scope until the tutorial copies them to
-recognized paths. Until a sign-off is merged to the default branch, `export`
-and `answer` refuse instead of responding from a draft.
-
-No Python runtime, API key or server is needed.
+recognized paths. Until a sign-off is merged to the default branch, the `trustbom export`
+and `trustbom answer` commands will refuse as they will not respond from an unapproved draft.
 
 All scenario data and the customer's [sample RFI](rfi/request.csv) are
 synthetic. Do not put real employee records or confidential customer questions
