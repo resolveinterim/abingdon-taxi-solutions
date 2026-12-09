@@ -31,9 +31,10 @@ The tutorial provides all of the steps to get started, but here is a quick summa
    trustbom scan
    ```
 
-The `workshop/` files are not in scope until the tutorial copies them to
-recognized paths. Until a sign-off is merged to the default branch, the `trustbom export`
-and `trustbom answer` commands will refuse as they will not respond from an unapproved draft.
+The `workshop/` files are artefacts for the tutorial, so the scan ignores them until
+the tutorial copies them to recognized paths. Until a sign-off is merged to the default
+branch via a pull request, `trustbom export` and `trustbom answer` refuse to respond
+from an unapproved draft.
 
 All scenario data and the customer's [sample RFI](rfi/request.csv) are
 synthetic. Do not put real employee records or confidential customer questions
