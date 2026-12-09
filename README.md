@@ -19,11 +19,10 @@ cd abingdon-taxi-solutions
 trustbom scan
 ```
 
-Install the CLI with the installer script (`install.sh` or `install.ps1` from the
-release page, see the [CLI installation reference](https://aitrustbom.com/install/))
-or, if you have Node.js, `npm install --global trustbom` (license terms: <https://aitrustbom.com/legal/terms/> or `trustbom license`; privacy policy:
-<https://aitrustbom.com/legal/privacy/>). You need Git and the `trustbom` CLI; **no Node.js (installer-script route), Python runtime, API
-key, or server** is needed. The `workshop/` files are not in scope until
+Install the CLI from the [install page](https://aitrustbom.com/install/); you also need
+Git. No Python runtime, API key or server is needed. Licence terms:
+<https://aitrustbom.com/legal/terms/>; privacy policy:
+<https://aitrustbom.com/legal/privacy/>. The `workshop/` files are not in scope until
 the tutorial copies them to recognized paths. All scenario data and the
 customer's [sample RFI](rfi/request.csv) are synthetic; do not put real
 employee records or confidential customer questions in this public
